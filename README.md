@@ -1,6 +1,9 @@
 # MineForge
 
+game link: https://www.roblox.com/games/118328040582074/mineforge
+
 **Mine it. Forge it. Fight with it.**
+
 
 MineForge is a Roblox game about making your own weapons by hand. On a quiet little island, you walk into a dark cave to mine ore. You bring it back, forge it into a weapon, and carry that weapon deeper into the cave.
 
@@ -110,5 +113,6 @@ The game can be played from the start. For now, it is open to invited testers on
 4. Add new content if the game needs it.
 
 ---
+inspired by the forge.
 
-© 2026 the maker of MineForge. All rights reserved. The files in `code/` are here to read and learn from. The full game is not included.
+https://www.roblox.com/games/76558904092080/The-Forge
