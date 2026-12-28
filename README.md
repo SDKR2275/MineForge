@@ -116,3 +116,5 @@ The game can be played from the start. For now, it is open to invited testers on
 inspired by the forge.
 
 https://www.roblox.com/games/76558904092080/The-Forge
+
+tech support: https://github.com/junhei0216
