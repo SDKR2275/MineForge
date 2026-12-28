@@ -120,3 +120,16 @@ inspired by the forge.
 https://www.roblox.com/games/76558904092080/The-Forge
 
 tech support: https://github.com/junhei0216
+
+---
+## License & Credit
+
+This project uses the [MIT License](LICENSE).
+
+If you use code from here, I would love a mention in your game, website or description:
+
+```markdown
+Some code from [MineForge by SDKR2275](https://github.com/SDKR2275/MineForge)
+```
+
+This is not required, but I would really appreciate it!
