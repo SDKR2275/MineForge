@@ -112,5 +112,18 @@ flowchart LR
 4. 增加新内容，如果有需要的话。
 
 ---
+受启发的游戏：https://www.roblox.com/games/76558904092080/The-Forge
+科技援助：https://github.com/junhei0216
 
-© 2026 MineForge 作者。保留所有权利。`code/` 里的文件只供阅读和学习，这里没有完整的游戏。
+---
+## License & Credit
+
+本项目采用 [MIT License](LICENSE)。
+
+如果你用了这里的代码，希望你能在游戏、网站或简介里提到我：
+
+```markdown
+部分代码来自 [SDKR2275 的 MineForge](https://github.com/SDKR2275/MineForge)
+```
+
+这不是强制要求，但我会很感谢！
