@@ -2,6 +2,8 @@
 
 game link: https://www.roblox.com/games/118328040582074/mineforge
 
+**English** | [简体中文](README.zh-CN.md)
+
 **Mine it. Forge it. Fight with it.**
 
 
